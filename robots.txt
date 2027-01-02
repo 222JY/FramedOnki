@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://222jy.github.io/FramedOnki/sitemap.xml

@@ -1,0 +1,1 @@
+import{w as e}from"./BaseLayout.astro_astro_type_script_index_0_lang.D7yIquxd.js";var t=`<svg viewBox="0 0 12 12"><use href="#i-ext"/></svg>`;function n(t){return`<span class="status st-${t.statusType}">${e(t.status)}</span>`}export{n,t};
